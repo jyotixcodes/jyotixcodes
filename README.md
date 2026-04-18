@@ -40,4 +40,5 @@ My personal developer portfolio.
 
 ## 📫 Connect with Me
 
-(Add LinkedIn later)
+www.linkedin.com/in/jyotikarmakar
+
